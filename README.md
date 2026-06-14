@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Racheal Abaasa — Developer Portfolio
 
 A clean, professional portfolio website built with plain HTML, CSS, and JavaScript. No frameworks, no build tools — just open in a browser.
@@ -82,3 +83,7 @@ Main ones:
 
 ---
 Built with HTML · CSS · Vanilla JS
+=======
+# portfolio
+Racheal Abaasa portfolio - get to know me 
+>>>>>>> 7d2559864e56fee3d788579832194db396459ae0
