@@ -306,7 +306,7 @@ ul { list-style: none; }
   margin-top: 2.5rem;
   flex-wrap: wrap;
 }
-.stat {}
+
 .stat-number {
   display: block;
   font-family: var(--font-display);
