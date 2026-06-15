@@ -1,0 +1,18 @@
+{
+  "name": "racheal-abaasa-portfolio",
+  "version": "1.0.0",
+  "description": "Racheal Abaasa - Software Developer Portfolio",
+  "main": "js/main.js",
+  "scripts": {
+    "dev": "echo 'Open index.html in your browser'",
+    "build": "echo 'No build needed for static site'",
+    "start": "echo 'Deploy to Vercel or open index.html'"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "software"
+  ],
+  "author": "Racheal Abaasa",
+  "license": "MIT"
+}
